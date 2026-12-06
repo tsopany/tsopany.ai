@@ -1,0 +1,23 @@
+{
+	"name": "tsopany-ai-website",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"build": "nuxt build",
+		"pages": "nuxt build --preset github_pages",
+		"demo": "npx serve .output/public",
+		"deploy": "npx gh-pages --dotfiles -d .output/public",
+		"dev": "nuxt dev",
+		"l": "pnpm up -i -L",
+		"generate": "nuxt generate",
+		"preview": "nuxt preview"
+	},
+	"dependencies": {
+		"nuxt": "^4.7.1",
+		"typescript": "^6.0.3"
+	},
+	"packageManager": "pnpm@12.26.0",
+	"devDependencies": {
+		"@nuxt/devtools": "^4.3.0"
+	}
+}
