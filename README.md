@@ -4,7 +4,7 @@ Website for **TsopanyAI**, served at [tsopany.ai](https://tsopany.ai).
 
 A static [Nuxt 4](https://nuxt.com) site, prerendered and hosted on GitHub Pages.
 
-> **Status:** placeholder. The index page is empty for now.
+> **Status:** single landing page. Download links and the version come from the latest published release of [tsopany/ai](https://github.com/tsopany/ai/releases).
 
 ## Requirements
 
@@ -38,7 +38,9 @@ The dev server runs on <http://localhost:4000>.
 ```
 app/
   app.vue            root component (renders the current page)
-  pages/index.vue    the home page
+  assets/css/main.css  global styles (body, links)
+  components/RobotMark.vue  the TsopanyAI robot logo
+  pages/index.vue    the landing page
 public/
   CNAME              custom domain for GitHub Pages (tsopany.ai)
   favicon.ico
